@@ -1,5 +1,55 @@
 {
   "basicInfo": {
+    "act4signvs": {
+      "id": "act4signvs",
+      "type": "CHECKIN_VS",
+      "displayType": "NONE",
+      "name": "May the Sunshine Still Sign-In Event",
+      "startTime": 1795446000,
+      "endTime": 1796295599,
+      "rewardEndTime": 1796295599,
+      "displayOnHome": false,
+      "hasStage": false,
+      "templateShopId": null,
+      "medalGroupId": null,
+      "ungroupedMedalIds": null,
+      "isReplicate": false,
+      "needFixedSync": false,
+      "trapDomainId": null,
+      "recType": "CAN_COMPLETE",
+      "isPageEntry": false,
+      "isMagnify": false,
+      "picGroup": [],
+      "usePicGroup": false
+    },
+    "act1football": {
+      "id": "act1football",
+      "type": "ENUM",
+      "displayType": "NONE",
+      "name": "Positional Football Championship",
+      "startTime": 1795446000,
+      "endTime": 1796641199,
+      "rewardEndTime": 1796900399,
+      "displayOnHome": true,
+      "hasStage": true,
+      "templateShopId": null,
+      "medalGroupId": null,
+      "ungroupedMedalIds": [
+        "medal_activity_act1football_01",
+        "medal_activity_act1football_02",
+        "medal_activity_act1football_03",
+        "medal_activity_act1football_04",
+        "medal_activity_act1football_05"
+      ],
+      "isReplicate": false,
+      "needFixedSync": false,
+      "trapDomainId": "template_trap_1football",
+      "recType": "SPECIAL",
+      "isPageEntry": false,
+      "isMagnify": false,
+      "picGroup": [],
+      "usePicGroup": false
+    },
     "act58sign": {
       "id": "act58sign",
       "type": "CHECKIN_ONLY",
@@ -6635,6 +6685,13 @@
     }
   },
   "homeActConfig": {
+    "act4signvs": {
+      "actId": "act4signvs",
+      "isPopupAfterCheckin": false,
+      "showTopBarMenu": true,
+      "actTopBarColor": "6a8029",
+      "actTopBarText": "May the Sunshine Still Sign-In Event"
+    },
     "act58sign": {
       "actId": "act58sign",
       "isPopupAfterCheckin": false,
@@ -7659,6 +7716,9 @@
     }
   },
   "zoneToActivity": {
+    "act1football_zone1": "act1football",
+    "act1football_zone2": "act1football",
+    "act1football_zone3": "act1football",
     "act50side_zone1": "act50side",
     "act50side_zone2": "act50side",
     "act42sre_zone1": "act42sre",
@@ -134972,6 +135032,267 @@
       }
     },
     "CHECKIN_VS": {
+      "act4signvs": {
+        "checkInDict": {
+          "1": {
+            "rewardList": [
+              {
+                "id": "ap_supply_lt_120",
+                "count": 1,
+                "type": "AP_SUPPLY"
+              },
+              {
+                "id": "4001",
+                "count": 30000,
+                "type": "GOLD"
+              }
+            ],
+            "order": 1
+          },
+          "2": {
+            "rewardList": [
+              {
+                "id": "4003",
+                "count": 200,
+                "type": "DIAMOND_SHD"
+              },
+              {
+                "id": "7001",
+                "count": 5,
+                "type": "TKT_RECRUIT"
+              }
+            ],
+            "order": 2
+          },
+          "3": {
+            "rewardList": [
+              {
+                "id": "32001",
+                "count": 1,
+                "type": "MATERIAL"
+              },
+              {
+                "id": "2003",
+                "count": 20,
+                "type": "CARD_EXP"
+              }
+            ],
+            "order": 3
+          },
+          "4": {
+            "rewardList": [
+              {
+                "id": "mod_update_token_1",
+                "count": 10,
+                "type": "MATERIAL"
+              },
+              {
+                "id": "ap_supply_lt_120",
+                "count": 1,
+                "type": "AP_SUPPLY"
+              }
+            ],
+            "order": 4
+          },
+          "5": {
+            "rewardList": [
+              {
+                "id": "3301",
+                "count": 30,
+                "type": "MATERIAL"
+              },
+              {
+                "id": "7002",
+                "count": 5,
+                "type": "TKT_INST_FIN"
+              }
+            ],
+            "order": 5
+          },
+          "6": {
+            "rewardList": [
+              {
+                "id": "3401",
+                "count": 300,
+                "type": "MATERIAL"
+              },
+              {
+                "id": "3003",
+                "count": 20,
+                "type": "MATERIAL"
+              }
+            ],
+            "order": 6
+          },
+          "7": {
+            "rewardList": [
+              {
+                "id": "mod_unlock_token",
+                "count": 1,
+                "type": "MATERIAL"
+              },
+              {
+                "id": "3302",
+                "count": 20,
+                "type": "MATERIAL"
+              }
+            ],
+            "order": 7
+          }
+        },
+        "voteTasteList": [
+          {
+            "plSweetNum": 5,
+            "plSaltyNum": 0,
+            "plTaste": 1
+          },
+          {
+            "plSweetNum": 4,
+            "plSaltyNum": 0,
+            "plTaste": 1
+          },
+          {
+            "plSweetNum": 3,
+            "plSaltyNum": 0,
+            "plTaste": 1
+          },
+          {
+            "plSweetNum": 2,
+            "plSaltyNum": 0,
+            "plTaste": 1
+          },
+          {
+            "plSweetNum": 1,
+            "plSaltyNum": 0,
+            "plTaste": 1
+          },
+          {
+            "plSweetNum": 4,
+            "plSaltyNum": 1,
+            "plTaste": 2
+          },
+          {
+            "plSweetNum": 3,
+            "plSaltyNum": 1,
+            "plTaste": 2
+          },
+          {
+            "plSweetNum": 3,
+            "plSaltyNum": 2,
+            "plTaste": 2
+          },
+          {
+            "plSweetNum": 2,
+            "plSaltyNum": 1,
+            "plTaste": 2
+          },
+          {
+            "plSweetNum": 0,
+            "plSaltyNum": 5,
+            "plTaste": 3
+          },
+          {
+            "plSweetNum": 0,
+            "plSaltyNum": 4,
+            "plTaste": 3
+          },
+          {
+            "plSweetNum": 0,
+            "plSaltyNum": 3,
+            "plTaste": 3
+          },
+          {
+            "plSweetNum": 0,
+            "plSaltyNum": 2,
+            "plTaste": 3
+          },
+          {
+            "plSweetNum": 0,
+            "plSaltyNum": 1,
+            "plTaste": 3
+          },
+          {
+            "plSweetNum": 1,
+            "plSaltyNum": 4,
+            "plTaste": 4
+          },
+          {
+            "plSweetNum": 1,
+            "plSaltyNum": 3,
+            "plTaste": 4
+          },
+          {
+            "plSweetNum": 2,
+            "plSaltyNum": 3,
+            "plTaste": 4
+          },
+          {
+            "plSweetNum": 1,
+            "plSaltyNum": 2,
+            "plTaste": 4
+          },
+          {
+            "plSweetNum": 1,
+            "plSaltyNum": 1,
+            "plTaste": 5
+          },
+          {
+            "plSweetNum": 2,
+            "plSaltyNum": 2,
+            "plTaste": 5
+          }
+        ],
+        "tasteInfoDict": {
+          "1": {
+            "plTaste": 1,
+            "tasteType": "SWEET",
+            "tasteText": "Sweet Defender"
+          },
+          "2": {
+            "plTaste": 2,
+            "tasteType": "SWEET",
+            "tasteText": "Sweet Dumpling Fan"
+          },
+          "3": {
+            "plTaste": 3,
+            "tasteType": "SALT",
+            "tasteText": "Salty Supporter"
+          },
+          "4": {
+            "plTaste": 4,
+            "tasteType": "SALT",
+            "tasteText": "Salty Dumpling Fan"
+          },
+          "5": {
+            "plTaste": 5,
+            "tasteType": "DRAW",
+            "tasteText": "Sweetsalt Liberal"
+          }
+        },
+        "tasteRewardDict": {
+          "SWEET": {
+            "tasteType": "SWEET",
+            "rewardItem": {
+              "id": "furni_duanwu2026_sweet_01",
+              "count": 1,
+              "type": "FURN"
+            }
+          },
+          "SALT": {
+            "tasteType": "SALT",
+            "rewardItem": {
+              "id": "furni_duanwu2026_salted_01",
+              "count": 1,
+              "type": "FURN"
+            }
+          }
+        },
+        "apSupplyOutOfDateDict": {
+          "ap_supply_lt_120": 1797850799
+        },
+        "versusTotalDays": 5,
+        "ruleText": "The Sweet VS Salty Showdown starts Nov 23 and ends Nov 27. During this period, Doctors can choose their preferred flavor to cheer for every day until the event concludes, and will obtain a Decorative Table the first time they sign in. The furniture variant obtained depends on your preferred flavor (Doctors who did not make a choice will get the reward of the winning side)"
+      },
       "act3signvs": {
         "checkInDict": {
           "1": {
@@ -207549,6 +207870,174 @@
               }
             ]
           },
+          "act50side_ex01": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_3",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_3",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex02": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_3",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_3",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex03": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex04": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex05": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex06": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex07": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_5",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_5",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_ex08": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_6",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_6",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
           "act50side_p-1": {
             "firstPassRewards": null,
             "firstCompleteRewards": null,
@@ -207566,6 +208055,27 @@
                 "occPercent": "ALWAYS",
                 "type": "ACTIVITY_ITEM",
                 "id": "act50side_melding_4",
+                "dropType": "COMPLETE"
+              }
+            ]
+          },
+          "act50side_s01": {
+            "firstPassRewards": null,
+            "firstCompleteRewards": null,
+            "passRewards": null,
+            "completeRewards": null,
+            "displayRewards": [
+              {
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_6",
+                "dropType": "COMPLETE"
+              }
+            ],
+            "displayDetailRewards": [
+              {
+                "occPercent": "ALWAYS",
+                "type": "ACTIVITY_ITEM",
+                "id": "act50side_melding_6",
                 "dropType": "COMPLETE"
               }
             ]
@@ -379318,6 +379828,9 @@
     }
   },
   "activityItems": {
+    "act1football": [
+      "act1football_milestone_point"
+    ],
     "act50side": [
       "act50side_melding_1",
       "act50side_melding_2",
@@ -388275,6 +388788,26 @@
       ],
       "picGroups": [],
       "startTs": 1794841200
+    },
+    {
+      "id": "dis_football_1",
+      "type": "ACTIVITY",
+      "funcId": "act1football",
+      "endTs": 1796641199,
+      "sortId": 152,
+      "itemId": null,
+      "timeNodes": [
+        {
+          "title": "<Positional Football Championship> is now open",
+          "ts": 1795446000
+        },
+        {
+          "title": "'TOURNAMENT' stages opened",
+          "ts": 1796050800
+        }
+      ],
+      "picGroups": [],
+      "startTs": 1795446000
     }
   ],
   "actFunData": {
@@ -413331,6 +413864,20 @@
     }
   },
   "kvSwitchData": {
+    "act1football": {
+      "kvSwitchInfo": {
+        "act1football_img_01": {
+          "isDefault": true,
+          "displayTime": 0,
+          "zoneId": null
+        },
+        "act1football_img_02": {
+          "isDefault": false,
+          "displayTime": 1796050800,
+          "zoneId": "act1football_ex04"
+        }
+      }
+    },
     "act18sre": {
       "kvSwitchInfo": {
         "act18sre_kv_01": {
@@ -422389,6 +422936,44 @@
     }
   },
   "activityTraps": {
+    "template_trap_1football": {
+      "templateTraps": {
+        "act1football_buff_1": {
+          "trapId": "act1football_buff_1",
+          "sortId": 1,
+          "trapName": "Stamina Tank",
+          "trapDesc": "Operator redeployment time -30%",
+          "trapText": "Ensures that all players have plenty of stamina, reducing the amount of rest they need.",
+          "trapTaskId": "act1football_buff_1_icon_1",
+          "trapUnlockDesc": "act1football_buff_1_icon_2",
+          "trapBuffId": "act1football_buff_unlock_1",
+          "availableCount": 36
+        },
+        "act1football_buff_2": {
+          "trapId": "act1football_buff_2",
+          "sortId": 2,
+          "trapName": "Expert Skills",
+          "trapDesc": "All Operators start with +10 SP",
+          "trapText": "Improves players' ball-control skills, ensuring that they get into form quickly.",
+          "trapTaskId": "act1football_buff_2_icon_1",
+          "trapUnlockDesc": "act1football_buff_2_icon_2",
+          "trapBuffId": "act1football_buff_unlock_2",
+          "availableCount": 36
+        }
+      },
+      "trapConstData": {
+        "stageUnlockTrapDesc": "'{0}' unlocked",
+        "trapMaximum": 1,
+        "stageCanNotUseTrap": [
+          "act1football_tr01"
+        ],
+        "mustSelectTrap": false,
+        "systemUnlockToast": "Training effect unlocked",
+        "squadSaveSuccessToast": "'{0}' active",
+        "lockedToast": "Clear OS-2 to unlock",
+        "showBtnBack": false
+      }
+    },
     "template_trap_46side": {
       "templateTraps": {
         "trap_267_xdmac1": {
@@ -422490,6 +423075,34 @@
     }
   },
   "activityTrapMissions": {
+    "template_trap_1football": {
+      "trapMissions": {
+        "act1football_buff_unlock_1": {
+          "id": "act1football_buff_unlock_1",
+          "description": "Clear PF-S-1",
+          "type": "ACTIVITY",
+          "rewards": [
+            {
+              "type": "TEMPLATE_TRAP",
+              "id": "act1football_buff_1",
+              "count": 1
+            }
+          ]
+        },
+        "act1football_buff_unlock_2": {
+          "id": "act1football_buff_unlock_2",
+          "description": "Clear PF-S-2",
+          "type": "ACTIVITY",
+          "rewards": [
+            {
+              "type": "TEMPLATE_TRAP",
+              "id": "act1football_buff_2",
+              "count": 1
+            }
+          ]
+        }
+      }
+    },
     "template_trap_46side": {
       "trapMissions": {
         "act46side_trap_unlock_1": {
@@ -423691,6 +424304,17 @@
     }
   },
   "activityCrossDayTrackTypeDataDict": {
+    "act1football_milestone_expand": {
+      "type": "act1football_milestone_expand",
+      "startTs": 1796050800,
+      "expireTs": 1796641199,
+      "dataDict": {
+        "milestone_expand": {
+          "updateEndTs": 1796122799,
+          "id": "milestone_expand"
+        }
+      }
+    },
     "act3enemyduel_milestone_day_track_1": {
       "type": "act3enemyduel_milestone_day_track_1",
       "startTs": 1790694000,
@@ -424166,6 +424790,9 @@
     }
   },
   "activityCrossDayTrackTypeMap": {
+    "act1football": [
+      "act1football_milestone_expand"
+    ],
     "act3enemyduel": [
       "act3enemyduel_milestone_day_track_1"
     ],
