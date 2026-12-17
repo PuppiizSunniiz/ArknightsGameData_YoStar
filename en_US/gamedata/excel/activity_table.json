@@ -1,5 +1,52 @@
 {
   "basicInfo": {
+    "act21mini": {
+      "id": "act21mini",
+      "type": "MINISTORY",
+      "displayType": "MINISTORY",
+      "name": "Bolívar Diagnosed",
+      "startTime": 1797508800,
+      "endTime": 1798109999,
+      "rewardEndTime": 1798369199,
+      "displayOnHome": true,
+      "hasStage": true,
+      "templateShopId": "shop_act21mini",
+      "medalGroupId": null,
+      "ungroupedMedalIds": [
+        "medal_activity_21mini_01",
+        "medal_activity_21mini_02"
+      ],
+      "isReplicate": false,
+      "needFixedSync": false,
+      "trapDomainId": null,
+      "recType": "SPECIAL",
+      "isPageEntry": false,
+      "isMagnify": false,
+      "picGroup": [],
+      "usePicGroup": false
+    },
+    "act9switch": {
+      "id": "act9switch",
+      "type": "SWITCH_ONLY",
+      "displayType": "NONE",
+      "name": "Friendship Sign-In Event",
+      "startTime": 1797508800,
+      "endTime": 1798369199,
+      "rewardEndTime": 1798369199,
+      "displayOnHome": false,
+      "hasStage": false,
+      "templateShopId": null,
+      "medalGroupId": null,
+      "ungroupedMedalIds": null,
+      "isReplicate": false,
+      "needFixedSync": false,
+      "trapDomainId": null,
+      "recType": "CAN_COMPLETE",
+      "isPageEntry": false,
+      "isMagnify": false,
+      "picGroup": [],
+      "usePicGroup": false
+    },
     "act4signvs": {
       "id": "act4signvs",
       "type": "CHECKIN_VS",
@@ -49,7 +96,7 @@
     },
     "act1football": {
       "id": "act1football",
-      "type": "ENUM",
+      "type": "ACT_FOOTBALL",
       "displayType": "NONE",
       "name": "Positional Football Championship",
       "startTime": 1795446000,
@@ -6710,6 +6757,13 @@
     }
   },
   "homeActConfig": {
+    "act9switch": {
+      "actId": "act9switch",
+      "isPopupAfterCheckin": false,
+      "showTopBarMenu": true,
+      "actTopBarColor": "472c6e",
+      "actTopBarText": "Friendship and Magic"
+    },
     "act4signvs": {
       "actId": "act4signvs",
       "isPopupAfterCheckin": false,
@@ -7741,6 +7795,7 @@
     }
   },
   "zoneToActivity": {
+    "act21mini_zone1": "act21mini",
     "act24sre_zone1": "act24sre",
     "act24sre_zone2": "act24sre",
     "act1football_zone1": "act1football",
@@ -185366,6 +185421,137 @@
       }
     },
     "SWITCH_ONLY": {
+      "act9switch": {
+        "constData": {
+          "activityTime": "Event period: Dec 17, 2026, 8:00 - Dec 27, 2026, 03:59",
+          "activityRule": "Unlock rewards once views on all platforms reach certain milestones\nReach 500,000 total views to unlock furniture: Friendship Journal\nReach 2,000,000 total views to unlock furniture: 'Friendship Message Board'"
+        },
+        "rewards": {
+          "act9switch_reward_50W": [
+            {
+              "id": "furni_littlePony_diary_01",
+              "count": 1,
+              "type": "FURN"
+            },
+            {
+              "id": "3401",
+              "count": 500,
+              "type": "MATERIAL"
+            },
+            {
+              "id": "2003",
+              "count": 20,
+              "type": "CARD_EXP"
+            }
+          ],
+          "act9switch_reward_200W": [
+            {
+              "id": "furni_littlePony_photoframe_01",
+              "count": 1,
+              "type": "FURN"
+            },
+            {
+              "id": "4001",
+              "count": 50000,
+              "type": "GOLD"
+            },
+            {
+              "id": "2004",
+              "count": 30,
+              "type": "CARD_EXP"
+            }
+          ]
+        },
+        "rewardShowDatas": {
+          "act9switch_reward_50W": {
+            "checkinId": "act9switch_reward_50W",
+            "rewardsTitle": "1",
+            "rewardShowItemDatas": [
+              {
+                "itemBundle": {
+                  "id": "furni_littlePony_diary_01",
+                  "count": 1,
+                  "type": "FURN"
+                },
+                "isMainReward": true
+              },
+              {
+                "itemBundle": {
+                  "id": "3401",
+                  "count": 500,
+                  "type": "MATERIAL"
+                },
+                "isMainReward": false
+              },
+              {
+                "itemBundle": {
+                  "id": "2003",
+                  "count": 20,
+                  "type": "CARD_EXP"
+                },
+                "isMainReward": false
+              }
+            ],
+            "mainRewardShowData": {
+              "mainRewardPicId": "act9switch_reward_50W",
+              "mainRewardName": "Friendship Journal",
+              "mainRewardCount": 1,
+              "hasTip": true,
+              "tipItemBundle": {
+                "id": "furni_littlePony_diary_01",
+                "count": 1,
+                "type": "FURN"
+              }
+            }
+          },
+          "act9switch_reward_200W": {
+            "checkinId": "act9switch_reward_200W",
+            "rewardsTitle": "2",
+            "rewardShowItemDatas": [
+              {
+                "itemBundle": {
+                  "id": "furni_littlePony_photoframe_01",
+                  "count": 1,
+                  "type": "FURN"
+                },
+                "isMainReward": true
+              },
+              {
+                "itemBundle": {
+                  "id": "4001",
+                  "count": 50000,
+                  "type": "GOLD"
+                },
+                "isMainReward": false
+              },
+              {
+                "itemBundle": {
+                  "id": "2004",
+                  "count": 30,
+                  "type": "CARD_EXP"
+                },
+                "isMainReward": false
+              }
+            ],
+            "mainRewardShowData": {
+              "mainRewardPicId": "act9switch_reward_200W",
+              "mainRewardName": "Friendship Message Board",
+              "mainRewardCount": 1,
+              "hasTip": true,
+              "tipItemBundle": {
+                "id": "furni_littlePony_photoframe_01",
+                "count": 1,
+                "type": "FURN"
+              }
+            }
+          }
+        },
+        "apSupplyOutOfDateDict": {},
+        "sortIdDict": {
+          "act9switch_reward_50W": 0,
+          "act9switch_reward_200W": 1
+        }
+      },
       "act8switch": {
         "constData": {
           "activityTime": "Event period: Jul 6, 2026, 8:00 - Jul 27, 2026, 03:59",
@@ -185897,6 +186083,47 @@
       }
     },
     "MINISTORY": {
+      "act21mini": {
+        "tokenItemId": "act21mini_token_shred",
+        "zoneDescList": {
+          "act21mini_zone1": {
+            "zoneId": "act21mini_zone1",
+            "unlockText": "Clear Main Theme 1-10 to unlock"
+          }
+        },
+        "favorUpList": {},
+        "extraDropZoneList": [
+          "main_0",
+          "main_1",
+          "main_2",
+          "main_3",
+          "main_4",
+          "main_5",
+          "main_6",
+          "main_7",
+          "main_8",
+          "main_9",
+          "main_10",
+          "main_11",
+          "main_12",
+          "main_13",
+          "main_14",
+          "act2mainss_zone1",
+          "act3mainss_zone1",
+          "act4mainss_zone1",
+          "weekly_1",
+          "weekly_2",
+          "weekly_3",
+          "weekly_4",
+          "weekly_5",
+          "weekly_6",
+          "weekly_7",
+          "weekly_8",
+          "weekly_9",
+          "weekly_10",
+          "act21mini_zone1"
+        ]
+      },
       "act20mini": {
         "tokenItemId": "act20mini_token_cork",
         "zoneDescList": {
@@ -326196,7 +326423,7 @@
             "description": "<When Rest Phase ends> <@ba.vup>+2</> stacks to active [Victoria] Alliance for every [Victoria] Operator of a different Tier on the field"
           },
           "garrison_49_a": {
-            "garrisonDesc": "<When obtained> Obtain 1 piece of 'Quick Combat Rations'",
+            "garrisonDesc": "<When obtained> Obtain 1 piece of 'Swift Combat Rations'",
             "eventType": "SERVER_GAIN",
             "eventTypeDesc": "Prep",
             "eventTypeIcon": "icon_gold",
@@ -326216,7 +326443,7 @@
                 "valueStr": null
               }
             ],
-            "description": "<When obtained> Obtain 1 piece of 'Quick Combat Rations'"
+            "description": "<When obtained> Obtain 1 piece of 'Swift Combat Rations'"
           },
           "garrison_50_a": {
             "garrisonDesc": "<In battle> The first 3 enemies defeated grant <@ba.vup>+2</> stacks to active [Victoria], [Foresight], and [Resilient] Alliances",
@@ -331155,7 +331382,7 @@
             "description": "<When Rest Phase ends> <@ba.vup>+4</> stacks to active [Victoria] Alliance for every [Victoria] Operator of a different Tier on the field"
           },
           "garrison_49_b": {
-            "garrisonDesc": "<When obtained> Obtain 2 pieces of 'Quick Combat Rations'",
+            "garrisonDesc": "<When obtained> Obtain 2 pieces of 'Swift Combat Rations'",
             "eventType": "SERVER_GAIN",
             "eventTypeDesc": "Prep",
             "eventTypeIcon": "icon_gold",
@@ -331175,7 +331402,7 @@
                 "valueStr": null
               }
             ],
-            "description": "<When obtained> Obtain 2 pieces of 'Quick Combat Rations'"
+            "description": "<When obtained> Obtain 2 pieces of 'Swift Combat Rations'"
           },
           "garrison_50_b": {
             "garrisonDesc": "<In battle> The first 3 enemies defeated grant <@ba.vup>+4</> stacks to active [Victoria], [Foresight], and [Resilient] Alliances",
@@ -335064,7 +335291,7 @@
             "effectCounterType": "NONE",
             "continuedRound": -1,
             "effectName": "Victoria",
-            "effectDesc": "[Victoria] Operators <@ba.vup>carrying equipment</> deal <@ba.vup>{0:0%}</> damage <@ba.acrem>(affected by no. of stacks)</>\n<Every <@ba.vup>25</> stacks> Obtain a random special Victorian Hammer\n<With <@ba.vup>6</> different [Victoria] Operators on field> All [Victoria] Operators carrying equipment gain <@ba.vup>+50%</> ATK, or <@ba.vup>+80%</> ATK if equipment is upgraded",
+            "effectDesc": "[Victoria] Operators <@ba.vup>carrying equipment</> deal <@ba.vup>{0:0%}</> damage <@ba.acrem>(affected by no. of stacks)</>\n<Every <@ba.vup>25</> stacks> Obtain a random special Victorian Hammer\n<With <@ba.vup>6</> different [Victoria] Operators on field> All [Victoria] Operators carrying 1 piece of equipment gain <@ba.vup>+50%</> ATK, or <@ba.vup>+80%</> ATK if equipment is upgraded",
             "effectDecoIconId": null,
             "enemyPrice": 0
           },
@@ -335493,7 +335720,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Quick Combat Rations",
+            "effectName": "Swift Combat Rations",
             "effectDesc": "On Deployment, <@ba.vup>+3</> SP; for every different Operator in the same Alliance, <@ba.vup>+3</> more SP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -335503,7 +335730,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Quick Combat Rations",
+            "effectName": "Swift Combat Rations",
             "effectDesc": "On Deployment, <@ba.vup>+6</> SP; for every different Operator in the same Alliance, <@ba.vup>+6</> more SP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -335593,7 +335820,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Tough Launcher",
+            "effectName": "Resilient Launcher",
             "effectDesc": "<@ba.vup>-30%</> Redeployment Time, <@ba.vdown>-30%</> HP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -335603,7 +335830,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Tough Launcher",
+            "effectName": "Resilient Launcher",
             "effectDesc": "<@ba.vup>-50%</> Redeployment Time, <@ba.vdown>-30%</> HP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -364728,7 +364955,7 @@
             "description": "<When Rest Phase ends> <@ba.vup>+2</> stacks to active [Victoria] Alliance for every [Victoria] Operator of a different Tier on the field"
           },
           "garrison_49_a": {
-            "garrisonDesc": "<When obtained> Obtain 1 piece of 'Quick Combat Rations'",
+            "garrisonDesc": "<When obtained> Obtain 1 piece of 'Swift Combat Rations'",
             "eventType": "SERVER_GAIN",
             "eventTypeDesc": "Prep",
             "eventTypeIcon": "icon_gold",
@@ -364748,7 +364975,7 @@
                 "valueStr": null
               }
             ],
-            "description": "<When obtained> Obtain 1 piece of 'Quick Combat Rations'"
+            "description": "<When obtained> Obtain 1 piece of 'Swift Combat Rations'"
           },
           "garrison_50_a": {
             "garrisonDesc": "<In battle> For every 2 enemies defeated, active [Victoria], [Foresight], and [Resilient] Alliances each gain <@ba.vup>+1</> stack",
@@ -367739,7 +367966,7 @@
             "description": "<When Rest Phase ends> <@ba.vup>+4</> stacks to active [Victoria] Alliance for every [Victoria] Operator of a different Tier on the field"
           },
           "garrison_49_b": {
-            "garrisonDesc": "<When obtained> Obtain 2 pieces of 'Quick Combat Rations'",
+            "garrisonDesc": "<When obtained> Obtain 2 pieces of 'Swift Combat Rations'",
             "eventType": "SERVER_GAIN",
             "eventTypeDesc": "Prep",
             "eventTypeIcon": "icon_gold",
@@ -367759,7 +367986,7 @@
                 "valueStr": null
               }
             ],
-            "description": "<When obtained> Obtain 2 pieces of 'Quick Combat Rations'"
+            "description": "<When obtained> Obtain 2 pieces of 'Swift Combat Rations'"
           },
           "garrison_50_b": {
             "garrisonDesc": "<In battle> For every 2 enemies defeated, <@ba.vup>+2</> stacks to active [Victoria], [Foresight], and [Resilient] Alliances",
@@ -369979,7 +370206,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Quick Combat Rations",
+            "effectName": "Swift Combat Rations",
             "effectDesc": "On Deployment, +3 SP; for every Operator in the same Alliance, +3 more SP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -369989,7 +370216,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Quick Combat Rations",
+            "effectName": "Swift Combat Rations",
             "effectDesc": "On Deployment, +6 SP; for every Operator in the same Alliance, +6 more SP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -370079,7 +370306,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Tough Launcher",
+            "effectName": "Resilient Launcher",
             "effectDesc": "-30% Redeployment Time, -30% HP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -370089,7 +370316,7 @@
             "effectType": "EQUIP",
             "effectCounterType": "NONE",
             "continuedRound": -1,
-            "effectName": "Tough Launcher",
+            "effectName": "Resilient Launcher",
             "effectDesc": "-50% Redeployment Time, -30% HP",
             "effectDecoIconId": null,
             "enemyPrice": 0
@@ -382638,7 +382865,896 @@
           "webBusType": "ak_act1autochess"
         }
       }
-    }
+    },
+    "ACT_FOOTBALL": {
+      "act1football": {
+        "zoneAdditionDataMap": {
+          "act1football_zone1": {
+            "zoneId": "act1football_zone1",
+            "unlockText": "Locked"
+          },
+          "act1football_zone2": {
+            "zoneId": "act1football_zone2",
+            "unlockText": "Unlocks after completing Qualifier"
+          },
+          "act1football_zone3": {
+            "zoneId": "act1football_zone3",
+            "unlockText": "Unlocks after completing a Qualifier stage for the first time"
+          }
+        },
+        "stageAdditionDataMap": {
+          "act1football_tr01": {
+            "stageId": "act1football_tr01",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_2",
+            "enemyTeamName": "Opponent",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 0,
+            "completePoint": 0
+          },
+          "act1football_01": {
+            "stageId": "act1football_01",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_3",
+            "enemyTeamName": "Amateur Players United",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 75,
+            "completePoint": 25
+          },
+          "act1football_02": {
+            "stageId": "act1football_02",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_3",
+            "enemyTeamName": "Amateur Players United",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 75,
+            "completePoint": 25
+          },
+          "act1football_03": {
+            "stageId": "act1football_03",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_3",
+            "enemyTeamName": "Amateur Players United",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 90,
+            "completePoint": 30
+          },
+          "act1football_04": {
+            "stageId": "act1football_04",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_3",
+            "enemyTeamName": "Amateur Players United",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 90,
+            "completePoint": 30
+          },
+          "act1football_05": {
+            "stageId": "act1football_05",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_4",
+            "enemyTeamName": "Field Team",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 120,
+            "completePoint": 40
+          },
+          "act1football_06": {
+            "stageId": "act1football_06",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_5",
+            "enemyTeamName": "Tactical Team",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 120,
+            "completePoint": 40
+          },
+          "act1football_07": {
+            "stageId": "act1football_07",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_6",
+            "enemyTeamName": "Straight Line Club",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 150,
+            "completePoint": 50
+          },
+          "act1football_ex01": {
+            "stageId": "act1football_ex01",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_7",
+            "enemyTeamName": "Team Goalkeeper-First",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 120,
+            "completePoint": 40
+          },
+          "act1football_ex02": {
+            "stageId": "act1football_ex02",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_8",
+            "enemyTeamName": "Ball Mania Club",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 120,
+            "completePoint": 40
+          },
+          "act1football_ex03": {
+            "stageId": "act1football_ex03",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_9",
+            "enemyTeamName": "Sportmen United",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 150,
+            "completePoint": 50
+          },
+          "act1football_ex04": {
+            "stageId": "act1football_ex04",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_10",
+            "enemyTeamName": "Magic FC",
+            "unlockBuffId": null,
+            "unlockBuffIcon": null,
+            "unlockBuffName": null,
+            "unlockBuffDesc": null,
+            "firstCompletePoint": 180,
+            "completePoint": 60
+          },
+          "act1football_s01": {
+            "stageId": "act1football_s01",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_2",
+            "enemyTeamName": "Opponent",
+            "unlockBuffId": "act1football_buff_1",
+            "unlockBuffIcon": "act1football_buff_1_icon_1",
+            "unlockBuffName": "Stamina Tank",
+            "unlockBuffDesc": "Operator redeployment time -30%",
+            "firstCompletePoint": 150,
+            "completePoint": 100
+          },
+          "act1football_s02": {
+            "stageId": "act1football_s02",
+            "selfTeamIcon": "act1football_teamicon_1",
+            "selfTeamName": "Rhodes Island Team",
+            "enemyTeamIcon": "act1football_teamicon_2",
+            "enemyTeamName": "Opponent",
+            "unlockBuffId": "act1football_buff_2",
+            "unlockBuffIcon": "act1football_buff_2_icon_1",
+            "unlockBuffName": "Expert Skills",
+            "unlockBuffDesc": "All Operators start with +10 SP",
+            "firstCompletePoint": 180,
+            "completePoint": 120
+          }
+        },
+        "milestoneList": [
+          {
+            "milestoneId": "mileStone_1",
+            "orderId": 1,
+            "tokenNum": 50,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_2",
+            "orderId": 2,
+            "tokenNum": 100,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_3",
+            "orderId": 3,
+            "tokenNum": 150,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_4",
+            "orderId": 4,
+            "tokenNum": 200,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_5",
+            "orderId": 5,
+            "tokenNum": 250,
+            "reward": {
+              "id": "30145",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_6",
+            "orderId": 6,
+            "tokenNum": 300,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_7",
+            "orderId": 7,
+            "tokenNum": 350,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_8",
+            "orderId": 8,
+            "tokenNum": 400,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_9",
+            "orderId": 9,
+            "tokenNum": 450,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_10",
+            "orderId": 10,
+            "tokenNum": 500,
+            "reward": {
+              "id": "31044",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_11",
+            "orderId": 11,
+            "tokenNum": 550,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_12",
+            "orderId": 12,
+            "tokenNum": 600,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_13",
+            "orderId": 13,
+            "tokenNum": 650,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_14",
+            "orderId": 14,
+            "tokenNum": 700,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_15",
+            "orderId": 15,
+            "tokenNum": 750,
+            "reward": {
+              "id": "mod_unlock_token",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_16",
+            "orderId": 16,
+            "tokenNum": 800,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_17",
+            "orderId": 17,
+            "tokenNum": 850,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_18",
+            "orderId": 18,
+            "tokenNum": 900,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_19",
+            "orderId": 19,
+            "tokenNum": 950,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_20",
+            "orderId": 20,
+            "tokenNum": 1000,
+            "reward": {
+              "id": "30044",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_21",
+            "orderId": 21,
+            "tokenNum": 1050,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_22",
+            "orderId": 22,
+            "tokenNum": 1100,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_23",
+            "orderId": 23,
+            "tokenNum": 1150,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_24",
+            "orderId": 24,
+            "tokenNum": 1200,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_25",
+            "orderId": 25,
+            "tokenNum": 1250,
+            "reward": {
+              "id": "30145",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_26",
+            "orderId": 26,
+            "tokenNum": 1300,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_27",
+            "orderId": 27,
+            "tokenNum": 1350,
+            "reward": {
+              "id": "31044",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_28",
+            "orderId": 28,
+            "tokenNum": 1400,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_29",
+            "orderId": 29,
+            "tokenNum": 1450,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_30",
+            "orderId": 30,
+            "tokenNum": 1500,
+            "reward": {
+              "id": "31094",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1795446000
+          },
+          {
+            "milestoneId": "mileStone_31",
+            "orderId": 31,
+            "tokenNum": 1550,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_32",
+            "orderId": 32,
+            "tokenNum": 1600,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_33",
+            "orderId": 33,
+            "tokenNum": 1650,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_34",
+            "orderId": 34,
+            "tokenNum": 1700,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_35",
+            "orderId": 35,
+            "tokenNum": 1750,
+            "reward": {
+              "id": "char_4171_wulfen@marthe#14",
+              "count": 1,
+              "type": "CHAR_SKIN"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_36",
+            "orderId": 36,
+            "tokenNum": 1800,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_37",
+            "orderId": 37,
+            "tokenNum": 1850,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_38",
+            "orderId": 38,
+            "tokenNum": 1900,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_39",
+            "orderId": 39,
+            "tokenNum": 1950,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_40",
+            "orderId": 40,
+            "tokenNum": 2000,
+            "reward": {
+              "id": "30044",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_41",
+            "orderId": 41,
+            "tokenNum": 2050,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_42",
+            "orderId": 42,
+            "tokenNum": 2100,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_43",
+            "orderId": 43,
+            "tokenNum": 2150,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_44",
+            "orderId": 44,
+            "tokenNum": 2200,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_45",
+            "orderId": 45,
+            "tokenNum": 2250,
+            "reward": {
+              "id": "30145",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_46",
+            "orderId": 46,
+            "tokenNum": 2300,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_47",
+            "orderId": 47,
+            "tokenNum": 2350,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_48",
+            "orderId": 48,
+            "tokenNum": 2400,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_49",
+            "orderId": 49,
+            "tokenNum": 2450,
+            "reward": {
+              "id": "2003",
+              "count": 10,
+              "type": "CARD_EXP"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_50",
+            "orderId": 50,
+            "tokenNum": 2500,
+            "reward": {
+              "id": "31044",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_51",
+            "orderId": 51,
+            "tokenNum": 2550,
+            "reward": {
+              "id": "31023",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_52",
+            "orderId": 52,
+            "tokenNum": 2600,
+            "reward": {
+              "id": "3302",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_53",
+            "orderId": 53,
+            "tokenNum": 2650,
+            "reward": {
+              "id": "30013",
+              "count": 2,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_54",
+            "orderId": 54,
+            "tokenNum": 2700,
+            "reward": {
+              "id": "4001",
+              "count": 10000,
+              "type": "GOLD"
+            },
+            "availTime": 1796050800
+          },
+          {
+            "milestoneId": "mileStone_55",
+            "orderId": 55,
+            "tokenNum": 2750,
+            "reward": {
+              "id": "30145",
+              "count": 1,
+              "type": "MATERIAL"
+            },
+            "availTime": 1796050800
+          }
+        ],
+        "npcCharDataDict": {
+          "5000001": {
+            "instId": 5000001,
+            "charId": "char_613_acmedc",
+            "level": 90,
+            "evolvePhase": "PHASE_2",
+            "mainSkillLevel": 7,
+            "specializeLevel": 3,
+            "potentialRank": 0,
+            "favorPoint": 25570,
+            "skinId": "char_613_acmedc#1",
+            "getTime": 1795446000
+          },
+          "5000002": {
+            "instId": 5000002,
+            "charId": "char_611_acnipe",
+            "level": 90,
+            "evolvePhase": "PHASE_2",
+            "mainSkillLevel": 7,
+            "specializeLevel": 3,
+            "potentialRank": 0,
+            "favorPoint": 25570,
+            "skinId": "char_611_acnipe#1",
+            "getTime": 1795446000
+          },
+          "5000003": {
+            "instId": 5000003,
+            "charId": "char_612_accast",
+            "level": 90,
+            "evolvePhase": "PHASE_2",
+            "mainSkillLevel": 7,
+            "specializeLevel": 3,
+            "potentialRank": 0,
+            "favorPoint": 25570,
+            "skinId": "char_612_accast#1",
+            "getTime": 1795446000
+          },
+          "5000004": {
+            "instId": 5000004,
+            "charId": "char_615_acspec",
+            "level": 90,
+            "evolvePhase": "PHASE_2",
+            "mainSkillLevel": 7,
+            "specializeLevel": 3,
+            "potentialRank": 0,
+            "favorPoint": 25570,
+            "skinId": "char_615_acspec#1",
+            "getTime": 1795446000
+          },
+          "5000005": {
+            "instId": 5000005,
+            "charId": "char_608_acpion",
+            "level": 90,
+            "evolvePhase": "PHASE_2",
+            "mainSkillLevel": 7,
+            "specializeLevel": 3,
+            "potentialRank": 0,
+            "favorPoint": 25570,
+            "skinId": "char_608_acpion#1",
+            "getTime": 1795446000
+          },
+          "5000006": {
+            "instId": 5000006,
+            "charId": "char_610_acfend",
+            "level": 90,
+            "evolvePhase": "PHASE_2",
+            "mainSkillLevel": 7,
+            "specializeLevel": 3,
+            "potentialRank": 0,
+            "favorPoint": 25570,
+            "skinId": "char_610_acfend#1",
+            "getTime": 1795446000
+          }
+        },
+        "constData": {
+          "milestonePointId": "act1football_milestone_point",
+          "milestoneTrackId": "act1football_milestone_expand"
+        }
+      }
+    },
+    "ARK_HUB": {},
+    "TYPE_ACT53SIDE": {}
   },
   "extraData": {
     "MAINLINE_BP": {
@@ -382659,6 +383775,9 @@
     }
   },
   "activityItems": {
+    "act21mini": [
+      "act21mini_token_shred"
+    ],
     "act24sre": [
       "act24side_melding_1_rep_1",
       "act24side_melding_2_rep_1",
@@ -383481,6 +384600,10 @@
     "act11d0": [
       1603886400,
       1605092399
+    ],
+    "act21mini": [
+      1797508800,
+      1798109999
     ],
     "act20mini": [
       1786622400,
@@ -391691,6 +392814,22 @@
       ],
       "picGroups": [],
       "startTs": 1796914800
+    },
+    {
+      "id": "dis_mini_21",
+      "type": "ACTIVITY",
+      "funcId": "act21mini",
+      "endTs": 1798109999,
+      "sortId": 155,
+      "itemId": "act21mini_token_shred",
+      "timeNodes": [
+        {
+          "title": "Event <Bolívar Diagnosed> is now open",
+          "ts": 1797508800
+        }
+      ],
+      "picGroups": [],
+      "startTs": 1797508800
     }
   ],
   "actFunData": {
@@ -416752,12 +417891,14 @@
         "act1football_img_01": {
           "isDefault": true,
           "displayTime": 0,
-          "zoneId": null
+          "stageId": null,
+          "passState": "PASS"
         },
         "act1football_img_02": {
           "isDefault": false,
           "displayTime": 1796050800,
-          "zoneId": "act1football_ex04"
+          "stageId": "act1football_ex04",
+          "passState": "COMPLETE"
         }
       }
     },
@@ -416766,12 +417907,14 @@
         "act18sre_kv_01": {
           "isDefault": true,
           "displayTime": 0,
-          "zoneId": null
+          "stageId": null,
+          "passState": "PASS"
         },
         "act18sre_kv_02": {
           "isDefault": false,
           "displayTime": 1704474000,
-          "zoneId": "act18side_08"
+          "stageId": "act18side_08",
+          "passState": "PASS"
         }
       }
     },
@@ -416780,12 +417923,14 @@
         "act18side_kv_01": {
           "isDefault": true,
           "displayTime": 0,
-          "zoneId": null
+          "stageId": null,
+          "passState": "PASS"
         },
         "act18side_kv_02": {
           "isDefault": false,
           "displayTime": 1672786800,
-          "zoneId": "act18side_08"
+          "stageId": "act18side_08",
+          "passState": "PASS"
         }
       }
     }
@@ -416818,7 +417963,8 @@
           "signalId": "act4mainss"
         }
       },
-      "randomEntrySwitchInfo": {}
+      "randomEntrySwitchInfo": {},
+      "entryAnimationInfo": {}
     },
     "act3mainss": {
       "entrySwitchInfo": {
@@ -416841,7 +417987,8 @@
           "signalId": "act3mainss"
         }
       },
-      "randomEntrySwitchInfo": {}
+      "randomEntrySwitchInfo": {},
+      "entryAnimationInfo": {}
     },
     "act45side": {
       "entrySwitchInfo": {
@@ -416858,7 +418005,8 @@
           "signalId": "act45side"
         }
       },
-      "randomEntrySwitchInfo": {}
+      "randomEntrySwitchInfo": {},
+      "entryAnimationInfo": {}
     },
     "act44side": {
       "entrySwitchInfo": {},
@@ -416875,7 +418023,8 @@
           "stageId": "act44side_st03",
           "signalId": "act44side.theme1"
         }
-      }
+      },
+      "entryAnimationInfo": {}
     },
     "act2mainss": {
       "entrySwitchInfo": {
@@ -416898,7 +418047,8 @@
           "signalId": null
         }
       },
-      "randomEntrySwitchInfo": {}
+      "randomEntrySwitchInfo": {},
+      "entryAnimationInfo": {}
     },
     "act25sre": {
       "entrySwitchInfo": {
@@ -416915,7 +418065,8 @@
           "signalId": null
         }
       },
-      "randomEntrySwitchInfo": {}
+      "randomEntrySwitchInfo": {},
+      "entryAnimationInfo": {}
     },
     "act25side": {
       "entrySwitchInfo": {
@@ -416932,7 +418083,8 @@
           "signalId": null
         }
       },
-      "randomEntrySwitchInfo": {}
+      "randomEntrySwitchInfo": {},
+      "entryAnimationInfo": {}
     }
   },
   "hiddenStageData": [
@@ -425756,6 +426908,9 @@
       "enemyDataLevelId": "Activities/ACT1AUTOCHESS/level_autochess_enemy_data"
     }
   },
+  "arkhubData": {
+    "itemData": {}
+  },
   "stringRes": {
     "act29sre": {
       "TEXT_PROGRESS_FORMAT_CAN_CLAIM": "<color=#FFFFFF>{0}/{1}</color>",
@@ -425827,10 +426982,12 @@
           "trapName": "Stamina Tank",
           "trapDesc": "Operator redeployment time -30%",
           "trapText": "Ensures that all players have plenty of stamina, reducing the amount of rest they need.",
-          "trapTaskId": "act1football_buff_1_icon_1",
-          "trapUnlockDesc": "act1football_buff_1_icon_2",
-          "trapBuffId": "act1football_buff_unlock_1",
-          "availableCount": 36
+          "trapIcon1": "act1football_buff_1_icon_1",
+          "trapIcon2": "act1football_buff_1_icon_2",
+          "trapTaskId": "act1football_buff_unlock_1",
+          "trapUnlockDesc": "Unlocks after completing <color=#3436fb>Training PF-S-1</color>",
+          "trapBuffId": "act1football_relic_01",
+          "availableCount": 1
         },
         "act1football_buff_2": {
           "trapId": "act1football_buff_2",
@@ -425838,10 +426995,12 @@
           "trapName": "Expert Skills",
           "trapDesc": "All Operators start with +10 SP",
           "trapText": "Improves players' ball-control skills, ensuring that they get into form quickly.",
-          "trapTaskId": "act1football_buff_2_icon_1",
-          "trapUnlockDesc": "act1football_buff_2_icon_2",
-          "trapBuffId": "act1football_buff_unlock_2",
-          "availableCount": 36
+          "trapIcon1": "act1football_buff_2_icon_1",
+          "trapIcon2": "act1football_buff_2_icon_2",
+          "trapTaskId": "act1football_buff_unlock_2",
+          "trapUnlockDesc": "Unlocks after completing <color=#3436fb>Training PF-S-2</color>",
+          "trapBuffId": "act1football_relic_02",
+          "availableCount": 1
         }
       },
       "trapConstData": {
@@ -425854,7 +427013,8 @@
         "systemUnlockToast": "Training effect unlocked",
         "squadSaveSuccessToast": "'{0}' active",
         "lockedToast": "Clear OS-2 to unlock",
-        "showBtnBack": false
+        "showBtnBack": false,
+        "useSpecialToast": true
       }
     },
     "template_trap_46side": {
@@ -425865,10 +427025,12 @@
           "trapName": "Avalanche Trigger System",
           "trapDesc": "For a short time after deployment, greatly increases the Avalanche Warning Index of its Avalanche Area",
           "trapText": "Snow Removal System",
-          "trapTaskId": "trap_267_xdmac1_icon_1",
-          "trapUnlockDesc": "trap_267_xdmac1_icon_2",
-          "trapBuffId": "act46side_trap_unlock_1",
-          "availableCount": 36
+          "trapIcon1": "trap_267_xdmac1_icon_1",
+          "trapIcon2": "trap_267_xdmac1_icon_2",
+          "trapTaskId": "act46side_trap_unlock_1",
+          "trapUnlockDesc": "Clear OS-2 to unlock",
+          "trapBuffId": "rune_act46side_xdmac1",
+          "availableCount": 3
         },
         "trap_268_xdmac2": {
           "trapId": "trap_268_xdmac2",
@@ -425876,10 +427038,12 @@
           "trapName": "Snow Retention System",
           "trapDesc": "While deployed, prevents Avalanches in its Avalanche Area, then retreats from the field after a period of time",
           "trapText": "Snow Removal System",
-          "trapTaskId": "trap_268_xdmac2_icon_1",
-          "trapUnlockDesc": "trap_268_xdmac2_icon_2",
-          "trapBuffId": "act46side_trap_unlock_2",
-          "availableCount": 36
+          "trapIcon1": "trap_268_xdmac2_icon_1",
+          "trapIcon2": "trap_268_xdmac2_icon_2",
+          "trapTaskId": "act46side_trap_unlock_2",
+          "trapUnlockDesc": "Clear OS-4 to unlock",
+          "trapBuffId": "rune_act46side_xdmac2",
+          "availableCount": 2
         },
         "trap_269_xdmac3": {
           "trapId": "trap_269_xdmac3",
@@ -425887,10 +427051,12 @@
           "trapName": "Avalanche Control System",
           "trapDesc": "While deployed, protects all units behind from Avalanches, and retreats from the field after an Avalanche occurs",
           "trapText": "Snow Removal System",
-          "trapTaskId": "trap_269_xdmac3_icon_1",
-          "trapUnlockDesc": "trap_269_xdmac3_icon_2",
-          "trapBuffId": "act46side_trap_unlock_3",
-          "availableCount": 36
+          "trapIcon1": "trap_269_xdmac3_icon_1",
+          "trapIcon2": "trap_269_xdmac3_icon_2",
+          "trapTaskId": "act46side_trap_unlock_3",
+          "trapUnlockDesc": "Clear OS-7 to unlock",
+          "trapBuffId": "rune_act46side_xdmac3",
+          "availableCount": 2
         }
       },
       "trapConstData": {
@@ -425903,7 +427069,8 @@
         "systemUnlockToast": "Snow Removal System unlocked",
         "squadSaveSuccessToast": "Snow Removal System Switched to '{0}'",
         "lockedToast": "Clear OS-2 to unlock",
-        "showBtnBack": false
+        "showBtnBack": false,
+        "useSpecialToast": false
       }
     },
     "act32side": {
@@ -425914,10 +427081,12 @@
           "trapName": "Block Reinforcement Device",
           "trapDesc": "Reinforces a forward barricade, increasing its max HP and DEF.",
           "trapText": "Automatic block reinforcement device. The most complex tactics start with the basics: Take cover.",
-          "trapTaskId": "trap_rnfcar_icon_1",
-          "trapUnlockDesc": "trap_rnfcar_icon_2",
-          "trapBuffId": "32sidetrap_1",
-          "availableCount": 36
+          "trapIcon1": "trap_rnfcar_icon_1",
+          "trapIcon2": "trap_rnfcar_icon_2",
+          "trapTaskId": "32sidetrap_1",
+          "trapUnlockDesc": "Clear CR-3 to unlock",
+          "trapBuffId": "rune_act32side_rnfcar",
+          "availableCount": 0
         },
         "trap_ads": {
           "trapId": "trap_ads",
@@ -425925,10 +427094,12 @@
           "trapName": "Temporary Cover",
           "trapDesc": "Intercepts direct shots from nearby enemies for 1s. Can be used up to 4 times.",
           "trapText": "High-energy counter-projectile system. Be careful about burns when in its vicinity while active.",
-          "trapTaskId": "trap_ads_icon_1",
-          "trapUnlockDesc": "trap_ads_icon_2",
-          "trapBuffId": "32sidetrap_2",
-          "availableCount": 36
+          "trapIcon1": "trap_ads_icon_1",
+          "trapIcon2": "trap_ads_icon_2",
+          "trapTaskId": "32sidetrap_2",
+          "trapUnlockDesc": "Clear CR-4 to unlock",
+          "trapBuffId": "rune_act32side_ads",
+          "availableCount": 0
         },
         "trap_edd": {
           "trapId": "trap_edd",
@@ -425936,10 +427107,12 @@
           "trapName": "Mine Deployer",
           "trapDesc": "Sends a detection line forward that extends until it reaches high ground; enemies that cross the detection line will be tagged with time bombs that also detonate Originium explosives when they explode.",
           "trapText": "Sensor-based mine deployment device. A challenge for the careful, a nightmare for the careless.",
-          "trapTaskId": "trap_edd_icon_1",
-          "trapUnlockDesc": "trap_edd_icon_2",
-          "trapBuffId": "32sidetrap_3",
-          "availableCount": 36
+          "trapIcon1": "trap_edd_icon_1",
+          "trapIcon2": "trap_edd_icon_2",
+          "trapTaskId": "32sidetrap_3",
+          "trapUnlockDesc": "Clear CR-5 to unlock",
+          "trapBuffId": "rune_act32side_edd",
+          "availableCount": 0
         }
       },
       "trapConstData": {
@@ -425953,7 +427126,8 @@
         "systemUnlockToast": null,
         "squadSaveSuccessToast": "Saved",
         "lockedToast": null,
-        "showBtnBack": true
+        "showBtnBack": true,
+        "useSpecialToast": false
       }
     }
   },
