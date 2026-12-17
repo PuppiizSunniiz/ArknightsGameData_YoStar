@@ -2526,7 +2526,7 @@
         },
         "description": {
           "m_defined": true,
-          "m_value": "기타 황무지 무스비스트가 근처에 있으면 공격력 상승 (중첩 가능)"
+          "m_value": "기타 황무지 무스비스트가 근처에 있으면 공격력 증가 (중첩 가능)"
         },
         "prefabKey": {
           "m_defined": false,
@@ -2650,6 +2650,14 @@
             "m_value": false
           },
           "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
           }

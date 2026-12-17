@@ -2521,7 +2521,7 @@
         },
         "description": {
           "m_defined": false,
-          "m_value": "이동 속도가 점차 빨라지고, 저지당한 후 첫 공격이 이동속도에 비례하여 높은 대미지를 준다."
+          "m_value": "이동 속도가 점차 빨라지고, 저지당한 후 첫 공격이 이동 속도에 비례하여 높은 대미지를 입힘"
         },
         "prefabKey": {
           "m_defined": false,
@@ -2645,6 +2645,14 @@
             "m_value": false
           },
           "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
           }

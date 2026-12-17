@@ -4029,7 +4029,7 @@
         },
         "description": {
           "m_defined": true,
-          "m_value": "전장에 있는 동안 환생의 피조물의 <@eb.key>공격력 상승</>, 동시에 공격 시 <@eb.key>쇠약 손상</> 적용"
+          "m_value": "전장에 있는 동안 환생의 피조물의 <@eb.key>공격력 증가</>, 동시에 공격 시 <@eb.key>쇠약 손상</> 적용"
         },
         "prefabKey": {
           "m_defined": true,
@@ -4153,6 +4153,14 @@
             "m_value": false
           },
           "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
           }
@@ -4363,6 +4371,14 @@
           "attractImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {
@@ -4547,6 +4563,14 @@
             "m_value": false
           },
           "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
           }
@@ -4759,6 +4783,14 @@
             "m_value": false
           },
           "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
           }
